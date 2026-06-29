@@ -1,4 +1,4 @@
-# Humanizer — Skill til at omgå AI-detektorer
+# Humanizer - Skill til at omgå AI-detektorer
 
 Omskriver AI-genereret tekst, så den kan omgå detektorer som Copyleaks.
 Anvender 34 humaniserings-mønstre, herunder detektor-specifikke teknikker
